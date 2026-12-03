@@ -1,0 +1,26 @@
+/* Round 7: maps each variant's tokens onto the round-6 structure.
+   Imported by every round-7 variant after ../v6/style.css. */
+body{font-family:var(--text);font-weight:var(--text-w,400)}
+h1,h2,h3,.brand,.foot-name{font-family:var(--display)}
+.sec-head h2,.pband h1,.mbox h2,.mhero h1,.jcol h3{font-family:var(--display);font-weight:var(--display-w)}
+.pband,.pband-tabs{background:var(--band)}
+.pband{border-bottom:var(--band-rule,0)}
+.pband-tabs{border-bottom:var(--band-rule,0);margin-top:calc(-1 * var(--band-rule-w,0px))}
+.pband h1{color:var(--band-ink)}
+.psub,.psub a{color:var(--band-sub)}
+.pcard{border-radius:var(--radius);box-shadow:var(--card-shadow,none);border:var(--card-border,0)}
+.mbox{background:var(--box-bg);border-radius:var(--box-radius,0)}
+.mbox h2,.mbox p{color:var(--box-ink)}
+.mbox .btn.light{background:var(--box-btn-bg);color:var(--box-btn-ink);border-color:var(--box-btn-bg)}
+.mbox .btn.ghost{border-color:var(--box-ink);color:var(--box-ink)}
+.mphoto{border-radius:var(--box-radius,0);overflow:hidden}
+.mintro-grid{gap:var(--intro-gap,0)}
+.mhero-shade{background:var(--shade)}
+.tile > a,.dir-cards a,.c-card,.pcard,.rect img,.rect-photo,.news-card-img,.c-box{border-radius:var(--radius)}
+.tile h3{font-family:var(--tile-font,var(--text));font-weight:var(--tile-w,900)}
+.tag{color:var(--tag-ink,#1F1A33);border-radius:var(--tag-radius,6px)}
+.btn{border-radius:var(--btn-radius,999px);font-family:var(--text)}
+.nav a{font-family:var(--text)}
+.dir-cards a{box-shadow:var(--card-shadow,none);border:var(--card-border,0);border-top:6px solid var(--dc)}
+.dir-list a{box-shadow:var(--card-shadow,none)}
+.site-foot{background:var(--foot-bg,var(--soft))}
